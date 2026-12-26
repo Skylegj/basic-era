@@ -1,0 +1,25 @@
+# В репозиторий входят только материалы для сдачи.
+/*
+!/.gitignore
+!/README.md
+!/PROMPT.md
+!/research.md
+!/era.md
+!/concept.md
+!/sources.md
+!/iterations.md
+!/index.html
+!/blocks/
+/blocks/*
+!/blocks/[0-9][0-9]-*.md
+!/assets/
+/assets/*
+!/assets/images/
+!/assets/fonts/
+/assets/images/*
+/assets/fonts/*
+!/assets/images/c64.jpg
+!/assets/images/1541.jpg
+!/assets/images/1702.jpg
+!/assets/images/datasette.jpg
+!/assets/fonts/stroka.woff

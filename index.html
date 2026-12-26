@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>СТРОКА 15 — курсы BASIC для Commodore 64 · Осень 1985</title>
+<meta name="description" content="Домашний программист приглашает на первый урок BASIC. Впишите свою строку между 10 и 20 и запустите программу. Учебная стилизация журнальной рекламы 1985 года.">
+<style>
+:root{--ink:#1e1e1a;--red:#cf3021;--paper:#f8f3e5;--teal:#086f76;--gold:#ffbf31;--sans:Arial,Helvetica,sans-serif;--heavy:'Arial Black',Arial,Helvetica,sans-serif;--mono:'Courier New',monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:14px}
+body{margin:0;color:var(--ink);background:var(--paper);font:clamp(17px,1.52vw,21px)/1.39 Georgia,'Times New Roman',serif}
+body:after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' opacity='.23' filter='url(%23n)' d='M0 0H180V180H0z'/%3E%3C/svg%3E");opacity:.4;mix-blend-mode:multiply;pointer-events:none;z-index:5}
+main{width:min(90%,1230px);margin:auto;container-type:inline-size}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,p,pre,figure,blockquote,dl,dd{margin:0}
+a{color:inherit;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00606a;outline-offset:5px}
+h2,h3,.label,.tag,header,.action,button,table th,dt,figcaption{font-family:var(--sans)}
+h2{font:900 clamp(36px,4.7cqw,63px)/.98 var(--heavy);letter-spacing:-.065em;text-wrap:balance}
+h3{font-weight:900;line-height:1.04;letter-spacing:-.04em}
+p+p{margin-top:.7em}
+p,blockquote{text-wrap:pretty}
+.label,.tag{font-weight:800;font-size:clamp(12px,1.23cqw,16px);text-transform:uppercase;letter-spacing:.09em;line-height:1.2}
+.tag{display:inline-block;background:var(--ink);color:var(--paper);padding:.38em .7em}
+.label{color:var(--red)}
+code,kbd,pre{font:700 .95em/1.3 var(--mono)}
+header,nav,.brand,.date{display:flex;align-items:center}
+header{gap:2.5cqw;padding:2cqw 0 1.4cqw;border-bottom:6px double;line-height:1}
+.brand{text-decoration:none;gap:.45em;font:italic 900 clamp(18px,2.4cqw,32px)/1 var(--heavy);letter-spacing:-.069em}
+.brand svg{width:1.4em;color:var(--red)}
+nav{margin-left:auto;gap:2.3cqw;font-size:clamp(14px,1.32cqw,18px);font-weight:bold;letter-spacing:-.02em}
+nav a{text-decoration:none;border-bottom:1px solid currentColor;padding:.17em 0}
+nav a:hover,.back:hover{color:var(--red)}
+.date{font-weight:900;font-size:clamp(14px,1.45cqw,20px);text-transform:uppercase;border-left:2px solid;padding:.25em 0 .25em 2.4cqw;letter-spacing:.02em;gap:.35em}
+h1{margin:2.2cqw 0 0}
+h1 svg{width:100%}
+.pitch{display:grid;grid-template-columns:39% 61%;align-items:center;margin:2.4cqw 0 3.3cqw}
+.sell{position:relative;z-index:1}
+.slogan{font:bold 4.68cqw/.96 'Times New Roman',serif;letter-spacing:-.055em}
+.slogan em{position:relative;font-weight:bold}
+.slogan svg{position:absolute;width:105%;max-width:none;bottom:-.12em;left:-2%;color:var(--red)}
+.pitch .intro{font:700 1.9cqw/1.17 var(--sans);letter-spacing:-.035em;margin:2cqw 0 0;max-width:19.2em}
+.promise{max-width:21em;font-size:1.71cqw;line-height:1.3;margin:1.15cqw 0 2cqw}
+.action,button{display:inline-flex;gap:1em;align-items:center;justify-content:center;text-decoration:none;background:var(--red);color:white;box-shadow:4px 4px var(--ink);font-weight:800;padding:.76em 1.1em;border:0;cursor:pointer;line-height:1.15;font-size:clamp(16px,1.64cqw,21px);border-radius:0}
+.action svg{width:1.6em}
+.action:hover,button:not(:disabled):hover{background:#a72619}
+.action:active,button:enabled:active{translate:2px 2px;box-shadow:2px 2px var(--ink)}
+.product{position:relative;align-self:stretch}
+.product img{width:99%;max-width:none;position:absolute;left:1%;top:3%;transform:rotate(-5deg);mix-blend-mode:multiply;filter:contrast(1.13) saturate(.78)}
+.product:before{content:"";position:absolute;left:1%;top:3%;width:99%;aspect-ratio:46/26;background:radial-gradient(var(--ink) .7px,transparent 1px) 0 0/3px 3px;clip-path:polygon(21.3% 89%,94.1% 48.5%,97% 52.3%,24.3% 93%);transform:rotate(-5deg)}
+.note{position:absolute;left:5%;top:1%;font:bold 1.98cqw/1.72 var(--mono);transform:rotate(-6deg);z-index:1}
+.note svg{position:absolute;width:81%;left:56%;top:41%;color:var(--red)}
+.product figcaption{position:absolute;right:1%;bottom:0;max-width:23em;text-align:right;font-size:1.2cqw;line-height:1.23}
+.product figcaption:before{content:"";display:block;width:7.8cqw;height:4.3cqw;border-right:1.5px solid;border-top:1.5px solid;transform:skew(44deg);margin:0 .2cqw .65em auto;transform-origin:bottom}
+.product figcaption b{font-weight:900}
+.band{border-top:6px double;padding:3.4cqw 0}
+.mail{display:grid;grid-template-columns:26fr 39fr 31fr;gap:3%;align-items:start}
+.mail h2{font-size:clamp(25px,3.05cqw,40px);margin:.42em 0 0;line-height:1.02}
+.mail .label{display:flex;align-items:center;gap:.6em;letter-spacing:.05em}
+.mail svg{width:2.25em;flex-shrink:0}
+.mail blockquote{font-size:.96em;line-height:1.35}
+.reply{border-left:1px solid;padding-left:9%;font-style:italic}
+.reply b{display:block;font:800 .85em var(--sans);color:var(--red);text-transform:uppercase;letter-spacing:.075em;margin-bottom:.6em}
+.history{display:grid;grid-template-columns:1.32fr 1fr;gap:5%;border-top:2px solid}
+.history h2{margin:.26em 0 .38em}
+.history p:first-of-type:first-letter{font:bold 3.4em/.83 'Times New Roman',serif;float:left;margin:.05em .07em 0 0}
+.history a{font-style:italic;font-weight:bold;color:var(--red);display:inline-block;margin-top:1em}
+.dates{border-top:7px solid var(--teal);border-bottom:2px solid var(--teal);padding:.65em 0;align-self:center}
+.dates h3{text-transform:uppercase;font-size:1.05em;letter-spacing:.02em;color:var(--teal);margin:0 0 .5em}
+.dates div{display:grid;grid-template-columns:4em 1fr;gap:.5em;border-top:1px solid #928d7c;padding:.48em 0;font:normal .82em/1.25 var(--sans)}
+dt{font-weight:900;font-size:1.3em;letter-spacing:-.04em;color:var(--teal)}
+.lesson{border:3px solid;padding:2.5cqw;margin:.5cqw 0 4cqw}
+.lessonhead{display:flex;align-items:center;gap:2.2cqw}
+.lessonhead .tag{background:var(--red);padding:.6em .8em;white-space:nowrap}
+.lessonhead h2{font-size:clamp(34px,4.5cqw,60px)}
+.lede{margin:1em 0;font-style:italic;font-size:1.1em}
+#practice{display:grid;grid-template-columns:52% 1fr;gap:3.3%;border-block:1px solid;padding:2cqw 0}
+[hidden]{display:none!important}
+@font-face{font-family:Stroka;src:url("assets/fonts/stroka.woff") format("woff")}.display{container-type:inline-size;align-self:start;padding:4px;border:1.55cqw solid #acb3ff;background:#343597}.screen{color:#acb3ff;font:normal 2.5cqw/1 Stroka,monospace;aspect-ratio:40/25;white-space:pre}
+.screen:after{content:"";display:inline-block;height:1em;width:1em;background:currentColor;vertical-align:top}
+.controls{align-self:center;min-width:0;font:normal clamp(16px,1.46cqw,19px)/1.35 var(--sans)}
+.controls h3{margin:0 0 .3em;font-size:1.45em}
+.controls label{display:block;font-weight:bold;margin:.85em 0 .25em}
+input{display:block;font:700 1.08em var(--mono);text-transform:uppercase;width:100%;padding:.55em;background:#fffdf6;border:2px solid;color:inherit;border-radius:0}
+.hint{font-size:.85em;display:block;margin:.5em 0}
+#preview{display:block;overflow-wrap:anywhere;white-space:pre-wrap;margin:.8em 0}
+#problem{font-weight:bold;color:#a91f14}
+.tools{display:flex;flex-wrap:wrap;gap:1em;margin-top:1em;align-items:center}
+button{font-size:1em;min-height:44px}
+#reset{font-weight:bold;color:var(--ink);background:none;box-shadow:none;padding:.25em 0;text-decoration:underline;text-underline-offset:.25em}
+#reset:hover{color:var(--red)}
+.why{font-size:.94em;margin-top:1.2em}
+.why b{color:var(--red);font-family:var(--sans)}
+.twice>div{min-width:0}.twice{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.twice pre{background:#343597;white-space:pre-wrap;overflow-wrap:anywhere;color:#acb3ff;padding:1em;font-size:clamp(13px,1.48cqw,19px);margin-top:.5em}
+.plan{padding-bottom:4cqw}
+.plan h2{margin:.25em 0}
+.plan table{width:100%;border-collapse:collapse;font:normal .91em/1.26 var(--sans);margin:1.3em 0 .85em;text-align:left;border-bottom:3px solid}
+.plan th,.plan td{padding:.52em .7em;border-bottom:1px solid #857f70}
+.plan thead{background:var(--ink);color:var(--paper);font-size:.86em;text-transform:uppercase;letter-spacing:.08em}
+.plan tr>:first-child{text-align:center;width:8%}
+.plan tbody th{font:900 1.18em var(--mono)}
+.plan tr>:nth-child(2){font-weight:bold;width:34%}
+.plan .line15{background:#ffcf56}
+.plan .line15 th span{position:relative}
+.line15 span:before{content:'';position:absolute;inset:-.2em -.54em;border:2px solid #bc3017;transform:rotate(-11deg);border-radius:50%}
+.plan p:last-child{font-style:italic}
+.equipment{border-top:7px solid var(--teal)}
+.equipment h2{color:var(--teal);margin-bottom:.35em}
+.devices{display:grid;grid-template-columns:1.55fr .84fr 1fr 1fr;margin:1.6em 0 1.1em;gap:2%}
+.devices img{width:100%;height:15cqw;object-fit:contain;mix-blend-mode:multiply}
+.devices .monitor{mix-blend-mode:normal;padding-block:var(--inset,1.35cqw)}
+.devices figcaption{position:relative;border-top:1px solid;padding:1.24em .2em .5em 0;font-size:clamp(14px,1.35cqw,18px);line-height:1.3;margin-top:1.5em}
+.devices b{display:block;font-weight:900;margin:.18em 0;font-size:1.12em;letter-spacing:-.03em}
+.devices span{position:absolute;left:0;top:-.82em;width:1.7em;height:1.7em;color:white;background:var(--teal);display:grid;place-items:center;font-weight:bold}
+.credit{font:normal 13px/1.4 var(--sans);margin-top:.7em}
+.tech{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:5%;border-block:2px solid;padding:1em 0;margin-top:1em}
+.tech p{font-size:1.14em;font-style:italic;line-height:1.22}
+.tech dl{font-size:.85em}.tech .spec{border-left:1px solid;padding-left:6%}
+.tech h3{margin-bottom:.55em}.tech dl div{display:flex;justify-content:space-between;font-family:var(--sans);padding:.25em 0;gap:1em}
+.tech dl div+div{border-top:1px dotted}
+.tech dt{font-size:1em;color:inherit;letter-spacing:0;font-weight:normal}
+.tech dd{font-weight:bold;text-align:right}
+.enroll{display:grid;grid-template-columns:40fr 55fr;gap:5%;align-items:center;padding:2cqw 0 4cqw}
+.enroll h2{margin-bottom:.5em}
+.enroll strong{display:block;color:var(--red);font:bold italic 1.55em/1.1 'Times New Roman',serif}
+.ticket{position:relative;border:2px dashed;padding:2cqw 2.4cqw}
+.ticket svg{position:absolute;top:-.84em;left:9%;height:1.62em;padding:0 .25em;background:var(--paper)}
+.ticket h3{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid;padding:.4em 0;font-size:clamp(18px,2.1cqw,28px)}
+.ticket h3 span{font-size:.68em;letter-spacing:.06em;text-transform:uppercase}
+.ticket p{display:flex;gap:.45em;font:normal .86em/1.4 var(--sans);margin:1.3em 0 .2em}
+.ticket p:after{content:'';flex:auto;min-width:3em;border-bottom:1px solid}
+footer{padding:1em 0 2em;border-top:6px double;display:flex;flex-wrap:wrap;row-gap:.55em;justify-content:space-between;font:bold 15px var(--sans)}
+footer small{flex-basis:100%;font:normal 13px/1.35 var(--sans)}
+@media(max-width:980px){
+main{width:92%}.pitch{grid-template-columns:42% 58%}.pitch .intro{font-size:max(17px,2cqw)}.promise{font-size:max(16px,1.86cqw)}.product img,.product:before{top:10%}.product figcaption{font-size:13px}.note{font-size:2.4cqw}.product figcaption:before{height:3cqw}
+.history{grid-template-columns:1.1fr 1fr}.tech{grid-template-columns:1fr 1.7fr}.devices{grid-template-columns:repeat(2,1fr);row-gap:2em}.devices img{height:22cqw;--inset:2cqw}
+}
+@media(max-width:760px){
+header{flex-wrap:wrap;justify-content:space-between;gap:12px;padding:17px 0 10px}.brand{font-size:clamp(13px,4.45cqw,25px)}.date{border:0;font-size:clamp(10px,2.95cqw,16px);padding:0}
+nav{order:3;justify-content:space-between;gap:5px;width:100%;border-top:1px solid;padding-top:8px}nav a{border:0}
+h1{margin-top:5cqw}.pitch{display:flex;flex-direction:column;align-items:stretch;margin:4cqw 0 7cqw}.sell{display:contents}.slogan{font-size:7.44cqw;line-height:.98;text-align:center}.slogan br{display:none}.slogan em{white-space:nowrap}
+.product{order:1;height:65cqw;margin:4cqw 0 3cqw}.product img{width:99%;left:0;top:3%}.product:before{width:99%;top:3%;left:0}.note{font-size:3.35cqw;left:3%;top:0}.product figcaption{font-size:clamp(11px,2.8cqw,15px);max-width:74%;right:2%}.product figcaption:before{height:7cqw;width:12cqw}
+.pitch .intro,.promise,.action{order:2;text-wrap:balance}.pitch .intro{max-width:none;font-size:clamp(20px,5cqw,26px)}.promise{margin: .5em 0 1em;max-width:none;font-size:18px}.action{align-self:start}
+.band,.plan,.enroll{padding:7cqw 0}.mail,.history,.enroll,.tech,#practice,.twice{grid-template-columns:1fr;gap:1.3em}
+.mail h2{font-size:clamp(28px,6.6cqw,38px)}.mail blockquote{font-size:18px}.reply{padding-left:1em;border-left:3px solid var(--red)}
+.dates div{font-size:15px}.lesson{border-width:2px;padding:4cqw;margin-bottom:7cqw}.lessonhead{display:block}.lessonhead h2{margin-top:.3em}
+#practice{padding:1em 0}.display{border-width:2cqw}
+.controls{font-size:16px}.controls h3{font-size:20px}
+.plan table{font-size:15px}.plan thead{display:none}.plan tr{display:grid;grid-template-columns:3em 1fr;border-top:1px solid}.plan tbody tr>th:first-child{grid-row:span 2;align-self:start;padding:.68em 0;width:auto}.plan tbody tr>:nth-child(2){width:auto;padding:.65em .5em .2em;font-size:16px}.plan td,.plan th{border:0}.plan td{padding:.15em .55em .7em}
+.devices{gap:1.3em 5%}.devices img{height:31cqw;--inset:2.8cqw}.tech .spec{border-left:none;padding:0}.tech dl div{font-size:14px}.tech dd{flex-shrink:0;max-width:50%}
+.ticket{padding:5cqw 3cqw}.ticket h3{font-size:4.7cqw}.ticket p{font-size:14px}.enroll{gap:2em}footer{font-size:13px}
+}
+@media print{
+body{background:white;color:black;font-size:11pt}body:after,nav,.action,#practice,.back{display:none!important}
+main{width:100%}.date{margin-left:auto}.twice{display:grid!important}.twice pre{background:white;color:black}
+section,figure,tr,.ticket{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main id="top">
+<section class="cover" aria-label="Обложка">
+<header>
+<div class="brand"><svg viewBox="0 0 52 34" fill="currentColor" aria-hidden="true"><path d="M0 33 12 1H23L11 33ZM15 33 27 1H38L26 33ZM30 33 42 1H52L41 33Z"/></svg>Домашний программист</div>
+<nav aria-label="В этом выпуске"><a href="#lesson">Первый урок</a><a href="#plan">План занятий</a><a href="#coupon">Купон</a></nav>
+<div class="date">Осень <b>1985</b></div>
+</header>
+<h1 aria-label="СТРОКА 15">
+<svg viewBox="0 0 1090 144" role="img" aria-label="СТРОКА 15">
+<defs>
+<g id="letters" fill-rule="evenodd">
+<path d="M119 52H79Q77 32 61 32Q39 32 39 66T61 100Q77 100 80 78H120Q116 132 61 132Q0 132 0 66T62 0Q114 0 119 52Z"/>
+<path d="M116 3H226V37H191V129H151V37H116Z"/>
+<path d="M232 3H294Q343 3 343 48Q343 93 295 93H272V129H232ZM272 34V62H286Q303 62 303 48T286 34Z"/>
+<path d="M407 0Q470 0 470 66T407 132Q344 132 344 66T407 0ZM407 33Q385 33 385 66T407 99Q429 99 429 66T407 33Z"/>
+<path d="M476 3H516V50L548 3H594L547 62L594 129H546L516 80V129H476Z"/>
+<path d="M579 129L623 3H671L716 129H673L668 109H625L620 129ZM634 80H659L646 36Z"/>
+</g>
+<path id="number" d="M730 26Q763 26 767 3H798V129H756V55H730ZM815 3H912V34H846L844 51Q853 44 871 44Q917 44 917 85Q917 132 861 132Q809 132 806 91H846Q848 102 862 102Q879 102 879 86Q879 70 862 70Q851 70 846 78L809 75Z"/>
+</defs>
+<g transform="translate(24 1) skewX(-10)">
+<g transform="translate(4 8)" fill="#1e1e1a"><use href="#letters"/><use href="#number"/></g>
+<g stroke="#f8f3e5" stroke-width="4" paint-order="stroke fill"><use href="#letters" fill="#1e1e1a"/><use href="#number" fill="#d63420"/></g>
+<path fill="#d63420" d="M929 3H1066L1071 31H929Z"/><path fill="#ef7424" d="M929 36H1072L1077 64H929Z"/><path fill="#f3b622" d="M929 69H1078L1083 97H929Z"/><path fill="#087881" d="M929 102H1084L1089 130H929Z"/>
+</g>
+</svg></h1>
+<div class="pitch">
+<div class="sell">
+<p class="slogan">Между 10 и 20 <br>начинается <br><em>ваше будущее!<svg viewBox="0 0 350 17" aria-hidden="true"><path fill="currentColor" d="M2 14Q120 -5 299 4Q342 6 348 11Q148 7 11 17Z"/></svg></em></p>
+<p class="intro">Курсы домашнего программирования на BASIC для владельцев Commodore&nbsp;64.</p>
+<p class="promise">Вы научитесь читать чужие программы, исправлять в&nbsp;них ошибки и&nbsp;писать свои.</p>
+<a class="action" href="#lesson">К первому уроку <svg viewBox="0 0 34 18" fill="none" stroke="currentColor" stroke-width="2.8" aria-hidden="true"><path d="M0 9H31M23 1L31 9 23 17"/></svg></a>
+</div>
+<figure class="product">
+<img src="assets/images/c64.jpg" width="4600" alt="Бежевый Commodore 64 со встроенной клавиатурой">
+<div class="note" aria-label="10 PRINT HELLO, 20 END. Пометка редактора между строками — 15?">10 PRINT "HELLO"<br>20 END
+<svg viewBox="0 0 166 53" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M96 22Q60 8 3 7M14 1L3 7 14 14M107 20L119 10 111 42M146 12L132 12 126 26C151 15 141 49 122 39M151 15C156 4 169 10 161 19L153 26 152 30M149 38L148 40"/></svg>
+</div>
+<figcaption><b>Commodore 64.</b> За этой клавиатурой<br>начинается наш первый урок.</figcaption>
+</figure>
+</div>
+</section>
+<section class="band mail">
+<div><div class="label"><svg viewBox="0 0 46 32" stroke="currentColor" stroke-width="2.7" fill="none" aria-hidden="true"><path d="M2 2H44V30H2ZM2 2L23 19 44 2M2 30L17 14M44 30L29 14"/></svg>Из редакционной почты</div>
+<h2>Вы уже умеете переписывать</h2></div>
+<blockquote><p><b>Уважаемая редакция!</b></p><p>Я перепечатал программу из вашего журнала. После трёх исправлений она заработала. Теперь я хочу изменить её, но совершенно не понимаю, с какой строки начать. Научите меня, пожалуйста, программировать!</p></blockquote>
+<blockquote class="reply"><b>Ответ редакции</b><p>Дорогой читатель! Начните со&nbsp;строки&nbsp;15.</p><p>Её нет в листинге? Вы верно заметили. Давайте сначала разберёмся, как компьютер читает вашу программу.</p></blockquote>
+</section>
+<section class="band history">
+<div><span class="label">Из колледжа — к вам на стол</span>
+<h2>Почему именно BASIC?</h2>
+<p>В Дартмутском колледже хотели, чтобы студенты и преподаватели могли решать свои задачи на компьютере без долгого изучения машинных команд. Для этого Джон Кемени и Томас Курц вместе со студентами создали BASIC.</p>
+<p>BASIC — <i lang="en">Beginner’s All-purpose Symbolic Instruction Code</i>, или «универсальный символический код инструкций для начинающих».</p>
+<p>В Дартмуте за разными терминалами работали на одной общей машине. А у вас дома достаточно включить Commodore 64 — встроенный BASIC V2 уже готов к работе. Набрали игру из журнала? Дайте <code>LIST</code>, найдите строку с числом попыток и замените пять на три. Наберите <code>RUN</code> — и попробуйте выиграть теперь!</p>
+<a href="#lesson">А какую строку измените вы?</a></div>
+<aside class="dates"><h3>Пять дат на полях</h3>
+<dl>
+<div><dt>1964</dt><dd>В Дартмуте заработали BASIC и система разделения времени.</dd></div>
+<div><dt>1975</dt><dd>Билл Гейтс и Пол Аллен разработали интерпретатор BASIC для Altair 8800.</dd></div>
+<div><dt>1977</dt><dd>Commodore получила лицензию на версию Microsoft BASIC для процессора 6502.</dd></div>
+<div><dt>1982</dt><dd>Появился Commodore 64.</dd></div>
+<div><dt>1985</dt><dd>Сентябрьский номер <i>COMPUTE!'s Gazette</i> предложил читателям приспособить погодную программу к своему городу. Для этого понадобилось изменить строки с данными.</dd></div>
+</dl></aside>
+</section>
+<section class="lesson" id="lesson">
+<div class="lessonhead"><span class="tag">Первый урок</span><h2>Ваша первая строка</h2></div>
+<p class="lede">Наша редакция оставила вам место между строками 10 и 20. Просим считать строку 15 авторской.</p>
+<div id="practice" hidden>
+<div class="display"><pre class="screen" id="screen" aria-label="Экран Commodore 64" aria-live="polite"></pre></div>
+<form class="controls" id="panel" autocomplete="off">
+<h3 id="step">Первый запуск</h3>
+<p id="explain" aria-live="polite">Команда LIST показывает текст программы в памяти. PRINT печатает сообщение, а END завершает программу. Нажмите RUN и проверьте, что получится.</p>
+<div id="edit" hidden>
+<label for="phrase">Ваша фраза</label>
+<input id="phrase" value="I AM A PROGRAMMER" aria-describedby="hint problem" spellcheck="false" autocapitalize="characters">
+<small id="hint" class="hint">До 24 знаков. Латинские буквы, цифры, пробелы и знаки ! ? . ,</small>
+<code id="preview"></code>
+<p id="problem" role="alert"></p>
+</div>
+<div class="tools"><button id="next" type="submit">RUN</button><button type="button" id="reset" hidden>Начать заново</button></div>
+</form>
+</div>
+<div class="twice" id="examples">
+<div><h3>Первый запуск</h3><p>Команда LIST показывает программу. PRINT печатает сообщение, а END завершает работу.</p><pre>LIST
+10 PRINT "HELLO"
+20 END
+
+RUN
+HELLO
+
+READY.</pre></div>
+<div><h3>После ввода строки 15</h3><p>Введите вторую команду PRINT и нажмите RETURN. Посмотрите, где оказалась новая строка.</p><pre>LIST
+10 PRINT "HELLO"
+15 PRINT "I AM A PROGRAMMER"
+20 END
+
+RUN
+HELLO
+I AM A PROGRAMMER
+
+READY.</pre></div>
+</div>
+<p class="why"><b>Почему 15?</b> Компьютер выполняет строки по порядку номеров, пока команда не изменит этот порядок. Между 10 и 20 подошёл бы любой целый номер от 11 до 19. Промежутки оставляют для хороших идей.</p>
+</section>
+<section class="plan" id="plan">
+<span class="label">План занятий</span>
+<h2>От строки до программы</h2>
+<p>Теперь вы знаете, где вставить команду. А как заставить машину запомнить ответ, принять решение или повторить расчёт? Загляните в нашу учебную тетрадь.</p>
+<table aria-label="План занятий курса Строка 15">
+<thead><tr><th>Строка</th><th>Занятие</th><th>Что попробуем</th></tr></thead>
+<tbody>
+<tr><th scope="row">10</th><td>Знакомство с компьютером</td><td>Напечатаем приветствие, посмотрим и запустим программу. <code>PRINT, LIST, RUN</code></td></tr>
+<tr class="line15"><th scope="row"><span>15</span></th><td>Первая самостоятельная правка</td><td>Вставим команду и исправим её под тем же номером.</td></tr>
+<tr><th scope="row">20</th><td>Компьютер задаёт вопросы</td><td>Получим ответ и запомним его в переменной. <code>INPUT</code></td></tr>
+<tr><th scope="row">30</th><td>Компьютер принимает решения</td><td>Проверим, угадано ли число. <code>IF, THEN</code></td></tr>
+<tr><th scope="row">40</th><td>Как заставить машину повторять</td><td>Отсчитаем попытки и разберём переход к строке. <code>FOR, NEXT, GOTO</code></td></tr>
+<tr><th scope="row">50</th><td>Работа с данными</td><td>Прочтём ряд температур. <code>DATA, READ</code></td></tr>
+<tr><th scope="row">60</th><td>Сохранение результатов</td><td>Сохраним программу и загрузим её снова. <code>SAVE, LOAD</code></td></tr>
+<tr><th scope="row">70</th><td>Собственная программа</td><td>Придумаем задачу, напишем решение и проверим его на нескольких примерах.</td></tr>
+</tbody></table>
+<p>Последнюю задачу задаёте вы. Что выберете — игру в числа или расчёт средней температуры за неделю?</p>
+</section>
+<section class="equipment band">
+<h2>Для занятий вам потребуется</h2>
+<p>Поставьте Commodore 64 рядом с телевизором или подходящим монитором. Раскройте журнал на странице с листингом. Отдельно приобретать BASIC не потребуется. Он уже ждёт вас внутри компьютера.</p>
+<div class="devices">
+<figure><img src="assets/images/c64.jpg" alt="Компьютер Commodore 64"><figcaption><span>1</span><b>Commodore 64</b>Компьютер и клавиатура в одном корпусе.</figcaption></figure>
+<figure><img class="monitor" src="assets/images/1702.jpg" alt="Цветной монитор Commodore 1702"><figcaption><span>2</span><b>Экран</b>Телевизор или совместимый монитор, например Commodore 1702.</figcaption></figure>
+<figure><img src="assets/images/datasette.jpg" alt="Кассетный накопитель Datasette"><figcaption><span>3</span><b>Кассета</b>Для записи и загрузки программ пригодится накопитель Datasette.</figcaption></figure>
+<figure><img src="assets/images/1541.jpg" alt="Дисковод Commodore 1541"><figcaption><span>4</span><b>Дискета</b>Другой вариант хранения с дисководом Commodore 1541.</figcaption></figure>
+</div>
+<div class="credit">Снимок <a href="https://commons.wikimedia.org/wiki/File:Commodore_1702_%28made_by_JVC%29_front.jpg">Commodore 1702 (made by JVC) front</a> — Gona.eu, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, без изменений. Остальные фотографии — Evan-Amos.</div>
+<div class="tech"><p>Для первого опыта накопитель не нужен. Если хотите продолжить завтра, сохраните программу перед выключением.</p>
+<div class="spec"><h3>Из технической тетради</h3>
+<dl><div><dt>Оперативная память</dt><dd>64 Кбайт</dd></div>
+<div><dt>Свободно для BASIC при включении</dt><dd>38 911 байт</dd></div>
+<div><dt>Текстовый экран</dt><dd>40 столбцов × 25 строк</dd></div>
+<div><dt>Встроенный язык</dt><dd>Commodore 64 BASIC V2</dd></div></dl></div></div>
+</section>
+<section class="enroll" id="coupon">
+<div><h2>Место между строк ещё свободно</h2>
+<p>Если в вашей тетради уже появилась строка 15, пора задумать целую программу. Заполните купон для учебной редакции журнала «Домашний программист».</p>
+<p>Строки 10 и 20 мы уже написали. <strong>Строка 15 — за вами!</strong></p></div>
+<div class="ticket">
+<svg viewBox="0 0 64 34" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="10" cy="8" r="6"/><circle cx="10" cy="26" r="6"/><path d="M15 11L57 25 61 24 30 16M15 23L57 9 61 10 30 18"/></svg>
+<h3><span>Отрывной купон</span> Курсы «СТРОКА 15»</h3>
+<p>Имя будущего программиста</p><p>Модель домашнего компьютера</p><p>Опыт программирования</p><p>Как назовёте свою первую программу?</p><p>Подпись</p>
+</div>
+</section>
+<footer><span>Домашний программист · Осень 1985</span><a class="back" href="#top">Наверх ↑</a><small>Учебная историческая реконструкция. Журнал «Домашний программист» и курсы «СТРОКА 15» вымышлены.</small></footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const panel = byId('panel'), screen = byId('screen'), field = byId('phrase');
+  const next = byId('next'), reset = byId('reset'), edit = byId('edit');
+  const initial = 'LIST\n10 PRINT "HELLO"\n20 END\n\nREADY.\n';
+  let phase, listing, message;
+  function show(phaseName,heading,tip,button,display){
+    phase = phaseName;
+    byId('step').textContent = heading;
+    byId('explain').textContent = tip;
+    next.textContent = button;
+    screen.textContent = display;
+    edit.hidden = phase !== 'edit';
+    reset.hidden = phase === 'start';
+    if (!byId('practice').hidden) {
+      requestAnimationFrame(() => {
+        const top = screen.getBoundingClientRect().top;
+        const bottom = next.getBoundingClientRect().bottom;
+        if (phase === 'edit' && bottom - top > innerHeight - 24) return;
+        if (top < 12 || bottom > innerHeight - 12) window.scrollBy(0, top - 12);
+      });
+    }
+  }
+  function preview(){
+    const raw = field.value;
+    let error = '';
+    if (!raw.trim()) error = 'Впишите хотя бы один видимый знак.';
+    else if (raw.length > 24) error = 'Сократите фразу до 24 знаков.';
+    else if (/[^a-zA-Z0-9 !?.,]/.test(raw)) error = 'Используйте латиницу, цифры, пробелы и знаки ! ? . , без кавычек.';
+    field.setAttribute('aria-invalid', String(Boolean(error)));
+    byId('problem').textContent = error;
+    byId('preview').textContent = error ? '' : '15 PRINT "' + raw.toUpperCase() + '"';
+    return !error;
+  }
+  function start(){
+    field.value = field.defaultValue;
+    preview();
+    show('start','Первый запуск','Команда LIST показывает текст программы в памяти. PRINT печатает сообщение, а END завершает программу. Нажмите RUN и проверьте, что получится.','RUN',initial);
+  }
+  function editMessage(){
+    show('edit','Попробуйте сами','Что, если до END успеть сказать ещё кое-что? Измените фразу или оставьте нашу. Подтвердите ввод клавишей RETURN или кнопкой ниже.','Ввести строку 15',initial+'RUN\nHELLO\n\nREADY.\n');
+    field.focus();
+    field.select();
+  }
+  field.addEventListener('input',preview);
+  reset.addEventListener('click',()=>{ start(); next.focus(); });
+  panel.addEventListener('submit',event=>{
+    event.preventDefault();
+    switch(phase){
+      case 'start': case 'again': editMessage(); break;
+      case 'edit':
+        if(!preview()){field.focus();return;}
+        message = field.value.toUpperCase();
+        listing = initial.replace('20 END', '15 PRINT "'+ message +'"\n20 END');
+        show('inserted','Строка на месте','Вы ввели строку 15 последней. Взгляните на новый LIST — она уже между 10 и 20. Нажмите RUN ещё раз.','RUN',listing);
+        next.focus();
+        break;
+      case 'inserted':
+        show('again','Вот что получилось!','Первую строчку сочинили мы. Вторую — вы.','Изменить фразу',listing+'RUN\nHELLO\n'+message+'\n\nREADY.\n');
+        break;
+    }
+  });
+  start();
+  byId('examples').hidden = true;
+  byId('practice').hidden = false;
+})();
+</script>
+</body>
+</html>
